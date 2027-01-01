@@ -1,21 +1,14 @@
 [
   {
-    "id": "2027-12-31T13:53-sv-zeilsheim",
-    "date": "2027-12-31T13:53:31.777Z",
-    "opponent": "SV Zeilsheim",
-    "home": true,
-    "competition": "Verbandsliga Mitte"
-  },
-  {
-    "id": "2027-12-31T13:53-sv-zeilsheim",
-    "date": "2027-12-31T13:53:31.794Z",
+    "id": "2028-01-01T14:29-sv-zeilsheim",
+    "date": "2028-01-01T14:29:35.847Z",
     "opponent": "SV Zeilsheim",
     "home": false,
     "competition": "Verbandsliga Mitte"
   },
   {
-    "id": "2027-12-31T13:53-tura-niederhoechstadt",
-    "date": "2027-12-31T13:53:31.808Z",
+    "id": "2028-01-01T14:29-tura-niederhoechstadt",
+    "date": "2028-01-01T14:29:35.863Z",
     "opponent": "Tura Niederhoechstadt",
     "home": false,
     "competition": "Verbandsliga Mitte"
